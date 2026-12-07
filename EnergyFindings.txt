@@ -1,0 +1,9 @@
+WattWatch: Energy Findings (2025, 200 meters, synthetic data)
+
+- Central is the biggest energy hotspot: 10.89 lakh kWh, about 26% of the city total of 42.45 lakh kWh. Action: start energy audits and demand-response programmes with its largest users.
+- East has the least reliable supply: 1,352 outage events and 1,25,660 outage minutes, about 40% of all outage time. Action: inspect East feeders and transformers first.
+- East meters also fail most: 5.8% of readings are Faulty against about 2% elsewhere, and all 10 worst meters are in East. Action: replace or repair these meters.
+- Industrial users consume the most: 47% of energy from only 19 of 200 meters. Action: target them for efficiency audits and load shifting.
+- Average peak usage is about 20% higher on weekdays (5.52 kWh) than weekends (4.58 kWh). Residential is the exception and peaks higher on weekends. Action: use time-of-day tariffs.
+- Demand is highest in May (4.46 lakh kWh), about 42% more per day than February. Action: plan extra capacity and finish maintenance before April.
+- Estimated annual energy cost is about Rs 3.31 crore, with Central the highest at Rs 83.4 lakh. Action: prioritise rooftop solar and savings schemes in Central.
